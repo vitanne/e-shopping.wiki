@@ -18,5 +18,6 @@ This is our agile project, our group is (no. 35)
 
 ## Meeting reports
 
-## Gant chart
+## Gantt chart
+
 
